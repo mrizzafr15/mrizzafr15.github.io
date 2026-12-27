@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kalkulator Biaya Admin Shopee Elektronik &amp; Gadget | HitungDagang</title>
+  <meta name="description" content="Hitung potongan admin Shopee kategori Elektronik &amp; Gadget (5.25%), program XTRA/Dinamis, dan biaya proses Rp1.250. Lengkap dengan harga jual minimal anti-boncos.">
+  <link rel="canonical" href="https://mrizzafr15.github.io/kalkulator-marketplace/shopee-elektronik-gadget/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Kalkulator Biaya Admin Shopee Elektronik &amp; Gadget | HitungDagang">
+  <meta property="og:description" content="Hitung potongan admin Shopee kategori Elektronik &amp; Gadget (5.25%), program XTRA/Dinamis, dan biaya proses Rp1.250. Lengkap dengan harga jual minimal anti-boncos.">
+  <meta property="og:url" content="https://mrizzafr15.github.io/kalkulator-marketplace/shopee-elektronik-gadget/">
+  <meta property="og:site_name" content="HitungDagang">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Kalkulator Biaya Admin Shopee Elektronik & Gadget","description":"Hitung potongan admin Shopee kategori Elektronik & Gadget (5.25%), program XTRA/Dinamis, dan biaya proses Rp1.250. Lengkap dengan harga jual minimal anti-boncos.","url":"https://mrizzafr15.github.io/kalkulator-marketplace/shopee-elektronik-gadget/","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"IDR"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Beranda","item":"https://mrizzafr15.github.io/"},{"@type":"ListItem","position":2,"name":"Marketplace","item":"https://mrizzafr15.github.io/kalkulator-marketplace/"},{"@type":"ListItem","position":3,"name":"Shopee Elektronik & Gadget"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Berapa biaya admin Shopee untuk elektronik dan HP?","acceptedAnswer":{"@type":"Answer","text":"Produk elektronik nilai tinggi umumnya berada di Kategori D dengan estimasi biaya admin sekitar 5,25% (Mall sekitar 4,7%-7,7% tergantung sub-kategori)."}},{"@type":"Question","name":"Apakah ada tambahan biaya pembayaran untuk Shopee Mall?","acceptedAnswer":{"@type":"Answer","text":"Ya, penjual Shopee Mall biasanya dikenakan tambahan biaya pembayaran sekitar 1,8% (dengan batas maksimal per kuantitas sesuai ketentuan resmi)."}},{"@type":"Question","name":"Kenapa diskon Rp10.000 di barang elektronik terasa sangat mengurangi profit?","acceptedAnswer":{"@type":"Answer","text":"Karena margin persentase barang elektronik sering sudah tipis, sehingga potongan voucher besar langsung memakan porsi besar laba rupiah."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">H</span>
+        <span>HitungDagang</span>
+      </a>
+      <nav class="site-nav" aria-label="Menu utama">
+        <a href="/kalkulator-marketplace/" class="is-active">Marketplace</a><a href="/kalkulator-hpp/" class="">HPP Usaha</a><a href="/kalkulator-ojol/" class="">Markup Ojol</a><a href="/tentang/" class="">Metode</a>
+        <a class="nav-cta" href="/toolkit-excel-umkm/">Toolkit Excel</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      
+      <nav class="breadcrumb" aria-label="Navigasi lokasi"><a href="/">Beranda</a><span aria-hidden="true">/</span> <a href="/kalkulator-marketplace/">Marketplace</a><span aria-hidden="true">/</span> <span aria-current="page">Shopee Elektronik &amp; Gadget</span></nav>
+      <div class="page-head">
+        <h1>Kalkulator Biaya Admin Shopee Elektronik &amp; Gadget</h1>
+        <p class="page-lead">Powerbank, TWS, perangkat audio, smartphone, dan gadget bernilai tinggi umumnya menikmati persentase admin Kategori D yang lebih rendah, namun nilai rupiah potongannya tetap besar karena harga jual tinggi.</p>
+      </div>
+
+      <section id="calc-marketplace" class="calc-grid"
+        data-platform="Shopee"
+        data-regular-admin="5.25"
+        data-mall-admin="6.5"
+        data-default-dynamic="4"
+        data-dynamic-cap="0"
+        data-processing-fee="1250">
+
+        <div class="panel">
+          <h2 class="panel-title">Input biaya &amp; harga jual</h2>
+
+          <div class="segmented" role="group" aria-label="Mode hitung">
+            <button type="button" id="mode-profit" class="is-active">Cek laba bersih</button>
+            <button type="button" id="mode-price">Cari harga jual ideal</button>
+          </div>
+
+          <div class="segmented" role="group" aria-label="Status toko">
+            <button type="button" id="seller-regular" class="is-active">Reguler / Star (5.25%)</button>
+            <button type="button" id="seller-mall">Mall / Official (6.5%)</button>
+          </div>
+
+          <div class="field-grid">
+            <div class="field">
+              <label for="inp-hpp">HPP / Modal barang</label>
+              <div class="input-wrap">
+                <span class="input-prefix">Rp</span>
+                <input id="inp-hpp" type="number" min="0" step="500" value="112000">
+              </div>
+            </div>
+            <div class="field">
+              <label for="inp-packing">Packing &amp; iklan / order</label>
+              <div class="input-wrap">
+                <span class="input-prefix">Rp</span>
+                <input id="inp-packing" type="number" min="0" step="500" value="6000">
+              </div>
+            </div>
+
+            <div class="field" id="wrap-sell-price">
+              <label for="inp-price">Harga jual di etalase</label>
+              <div class="input-wrap">
+                <span class="input-prefix">Rp</span>
+                <input id="inp-price" type="number" min="0" step="500" value="215000">
+              </div>
+            </div>
+            <div class="field is-hidden" id="wrap-target-margin">
+              <label for="inp-target-margin">Target margin bersih</label>
+              <div class="input-wrap">
+                <input id="inp-target-margin" type="number" min="1" max="75" step="1" value="25">
+                <span class="input-suffix">%</span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="inp-discount">Diskon / voucher toko</label>
+              <div class="input-wrap">
+                <span class="input-prefix">Rp</span>
+                <input id="inp-discount" type="number" min="0" step="500" value="10000">
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="inp-admin">Tarif admin / komisi</label>
+              <div class="input-wrap">
+                <input id="inp-admin" type="number" min="0" max="40" step="0.25" value="5.25">
+                <span class="input-suffix">%</span>
+              </div>
+            </div>
+            <div class="field">
+              <label for="inp-dynamic">Gratis Ongkir / Promo XTRA</label>
+              <div class="input-wrap">
+                <input id="inp-dynamic" type="number" min="0" max="30" step="0.25" value="4">
+                <span class="input-suffix">%</span>
+              </div>
+              <span class="field-hint">Sesuaikan dengan persentase XTRA aktif di toko Anda.</span>
+            </div>
+
+            <div class="field">
+              <label for="inp-proc">Biaya proses pesanan</label>
+              <div class="input-wrap">
+                <span class="input-prefix">Rp</span>
+                <input id="inp-proc" type="number" min="0" step="50" value="1250">
+              </div>
+            </div>
+
+            <div class="field field-full">
+              <label class="check-row">
+                <input id="chk-xtra" type="checkbox" checked>
+                <span>Aktifkan potongan Program XTRA</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel" aria-live="polite">
+          <h2 class="panel-title">Hasil perhitungan</h2>
+          <div class="result-hero">
+            <div id="res-hero-label" class="result-label">Laba bersih per pesanan</div>
+            <div id="res-hero-value" class="result-value tabular">Rp0</div>
+            <div id="res-status-pill" class="status-pill status-safe">Menghitung...</div>
+          </div>
+
+          <div class="split-bar" aria-hidden="true">
+            <div id="seg-cost" class="split-seg-cost" style="width: 50%"></div>
+            <div id="seg-fee" class="split-seg-fee" style="width: 20%"></div>
+            <div id="seg-profit" class="split-seg-profit" style="width: 30%"></div>
+          </div>
+          <div class="split-legend">
+            <span><i class="dot" style="background:#4D635B"></i>Modal</span>
+            <span><i class="dot" style="background:#B45309"></i>Potongan</span>
+            <span><i class="dot" style="background:#0B6E4F"></i>Laba bersih</span>
+          </div>
+
+          <table class="ledger">
+            <tbody>
+              <tr><td>Harga setelah diskon</td><td class="num" id="res-net-price">Rp0</td></tr>
+              <tr><td>Potongan admin / komisi</td><td class="num" id="res-admin-fee">Rp0</td></tr>
+              <tr><td>Program XTRA</td><td class="num" id="res-dyn-fee">Rp0</td></tr>
+              <tr><td>Biaya proses pesanan</td><td class="num" id="res-proc-fee">Rp0</td></tr>
+              <tr><td><strong>Total potongan platform</strong></td><td class="num"><strong id="res-total-fee">Rp0</strong></td></tr>
+              <tr><td>Dana cair ke saldo</td><td class="num" id="res-payout">Rp0</td></tr>
+              <tr><td>Total modal (HPP + packing)</td><td class="num" id="res-cost">Rp0</td></tr>
+              <tr class="ledger-total"><td>Laba bersih / order</td><td class="num" id="res-profit">Rp0</td></tr>
+              <tr><td>Harga minimal aman (target margin)</td><td class="num"><strong id="res-min-price">Rp0</strong></td></tr>
+            </tbody>
+          </table>
+
+          <div class="result-actions">
+            <button type="button" id="btn-copy-summary" class="btn btn-secondary btn-sm">Salin ringkasan</button>
+            <span id="copy-feedback" class="copy-feedback"></span>
+          </div>
+        </div>
+      </section>
+
+      
+    <section class="toolkit-cta" aria-label="Rekomendasi Toolkit UMKM">
+      <div>
+        <h2>Jualan Elektronik &amp; Gadget lebih dari 1 produk?</h2>
+        <p>Hitung sampai 25 SKU sekaligus, catat arus kas harian, dan pantau stok bahan otomatis di satu workbook Excel + panduan PDF praktis.</p>
+      </div>
+      <div class="toolkit-cta-box">
+        <div class="price-row">
+          <span class="price-now tabular">Rp49.000</span>
+          <span class="price-old tabular">Rp99.000</span>
+        </div>
+        <a class="btn btn-primary" href="https://lynk.id/mrizzafr/5pve2nde2dov" target="_blank" rel="noopener">Ambil Toolkit Excel + PDF</a>
+        <a class="sub-link" href="/toolkit-excel-umkm/">Lihat isi 6 sheet &amp; panduan</a>
+      </div>
+    </section>
+  
+
+      <div class="content-split">
+        <section class="panel">
+          <h2 class="panel-title">Tips menjaga margin Elektronik &amp; Gadget</h2>
+          <ul class="tips-list">
+            <li>Masukkan biaya kartu garansi, packing kardus tebal, dan asuransi pengiriman internal bila dibutuhkan.</li><li>Pada produk di atas Rp1.000.000, perhatikan batas maksimal (cap) biaya layanan pada program XTRA terbaru.</li><li>Siapkan cadangan dana garansi tukar unit baru sekitar 1%-2% dari harga modal.</li>
+          </ul>
+        </section>
+        <section class="panel">
+          <h2 class="panel-title">Pertanyaan umum</h2>
+          
+    <div class="faq-list">
+      
+        <details open>
+          <summary>Berapa biaya admin Shopee untuk elektronik dan HP?</summary>
+          <p>Produk elektronik nilai tinggi umumnya berada di Kategori D dengan estimasi biaya admin sekitar 5,25% (Mall sekitar 4,7%-7,7% tergantung sub-kategori).</p>
+        </details>
+        <details>
+          <summary>Apakah ada tambahan biaya pembayaran untuk Shopee Mall?</summary>
+          <p>Ya, penjual Shopee Mall biasanya dikenakan tambahan biaya pembayaran sekitar 1,8% (dengan batas maksimal per kuantitas sesuai ketentuan resmi).</p>
+        </details>
+        <details>
+          <summary>Kenapa diskon Rp10.000 di barang elektronik terasa sangat mengurangi profit?</summary>
+          <p>Karena margin persentase barang elektronik sering sudah tipis, sehingga potongan voucher besar langsung memakan porsi besar laba rupiah.</p>
+        </details>
+    </div>
+  
+        </section>
+      </div>
+
+      
+      
+    <section class="section-block">
+      <div class="section-head">
+        <h2>Kalkulator terkait</h2>
+      </div>
+      <div class="link-grid">
+        
+          <a class="link-item" href="/kalkulator-marketplace/shopee-kesehatan-suplemen/">
+            <strong>Shopee Kesehatan &amp; Suplemen</strong>
+            <span>Admin 6.75%</span>
+          </a>
+          <a class="link-item" href="/kalkulator-marketplace/shopee-hobi-olahraga/">
+            <strong>Shopee Hobi &amp; Olahraga</strong>
+            <span>Admin 10%</span>
+          </a>
+          <a class="link-item" href="/kalkulator-marketplace/shopee-produk-digital/">
+            <strong>Shopee Produk Digital &amp; Voucher</strong>
+            <span>Admin 2.5%</span>
+          </a>
+          <a class="link-item" href="/kalkulator-marketplace/tiktok-tokopedia-fashion/">
+            <strong>TikTok Shop / Tokopedia Fashion &amp; Pakaian</strong>
+            <span>Admin 9.5%</span>
+          </a>
+          <a class="link-item" href="/kalkulator-hpp/martabak-manis/">
+            <strong>HPP Martabak Manis (Terang Bulan)</strong>
+            <span>Hitung modal produksi</span>
+          </a>
+          <a class="link-item" href="/kalkulator-ojol/gofood-umkm/">
+            <strong>Markup GoFood UMKM</strong>
+            <span>Harga jual anti-boncos</span>
+          </a>
+      </div>
+    </section>
+  
+
+      <p class="disclaimer">Catatan: Tarif estimasi Shopee (Kategori D) mengacu pada gambaran umum 2025/2026 dan dapat berbeda di tiap sub-kategori atau promo. Selalu sesuaikan kolom tarif dengan rincian penghasilan di Seller Centre Anda.</p>
+    
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>HitungDagang</h3>
+          <p>Kalkulator gratis HPP, potongan marketplace, dan harga jual ojol untuk UMKM Indonesia.</p>
+        </div>
+        <div>
+          <h3>Kalkulator Marketplace</h3>
+          <ul>
+            <li><a href="/kalkulator-marketplace/">Semua kategori</a></li>
+            <li><a href="/kalkulator-marketplace/shopee-fashion-wanita/">Shopee Fashion</a></li>
+            <li><a href="/kalkulator-marketplace/shopee-skincare-kecantikan/">Shopee Skincare</a></li>
+            <li><a href="/kalkulator-marketplace/tiktok-tokopedia-fashion/">TikTok Shop / Tokopedia</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Kalkulator HPP &amp; Ojol</h3>
+          <ul>
+            <li><a href="/kalkulator-hpp/">Semua HPP usaha</a></li>
+            <li><a href="/kalkulator-hpp/kopi-susu-gula-aren/">HPP Kopi Susu</a></li>
+            <li><a href="/kalkulator-hpp/ayam-geprek/">HPP Ayam Geprek</a></li>
+            <li><a href="/kalkulator-ojol/gofood-umkm/">Markup GoFood</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Produk &amp; Info</h3>
+          <ul>
+            <li><a href="/toolkit-excel-umkm/">Toolkit Excel + PDF</a></li>
+            <li><a href="/tentang/">Metode &amp; disclaimer</a></li>
+            <li><a href="/sitemap.xml">Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Pembaruan data referensi: Desember 2026</span>
+        <span>Periksa tarif terbaru di menu Rincian Penghasilan Seller Centre atau dashboard merchant Anda.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kalkulator Harga Jual GrabFood Merchant | HitungDagang</title>
+  <meta name="description" content="Simulasi komisi GrabFood (25% + PPN 11%). Cek harga jual aman dan perbandingan 3 aplikasi pesan-antar makanan.">
+  <link rel="canonical" href="https://mrizzafr15.github.io/kalkulator-ojol/grabfood-standar/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Kalkulator Harga Jual GrabFood Merchant | HitungDagang">
+  <meta property="og:description" content="Simulasi komisi GrabFood (25% + PPN 11%). Cek harga jual aman dan perbandingan 3 aplikasi pesan-antar makanan.">
+  <meta property="og:url" content="https://mrizzafr15.github.io/kalkulator-ojol/grabfood-standar/">
+  <meta property="og:site_name" content="HitungDagang">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Kalkulator Harga Jual GrabFood Merchant","description":"Simulasi komisi GrabFood (25% + PPN 11%). Cek harga jual aman dan perbandingan 3 aplikasi pesan-antar makanan.","url":"https://mrizzafr15.github.io/kalkulator-ojol/grabfood-standar/","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"IDR"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Beranda","item":"https://mrizzafr15.github.io/"},{"@type":"ListItem","position":2,"name":"Markup Ojol","item":"https://mrizzafr15.github.io/kalkulator-ojol/"},{"@type":"ListItem","position":3,"name":"GrabFood"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Berapa persen komisi GrabFood terbaru?","acceptedAnswer":{"@type":"Answer","text":"Rentang umum di Indonesia berkisar 20% hingga 30% sesuai tipe kemitraan dan negosiasi komersial pada dashboard GrabMerchant."}},{"@type":"Question","name":"Bagaimana cara menghitung harga GrabFood agar untung sama dengan offline?","acceptedAnswer":{"@type":"Answer","text":"Bagi harga offline Anda dengan (1 - Komisi% x (1 + PPN Komisi%)). Untuk komisi 25% + PPN 11%, pembaginya adalah 0,7225."}},{"@type":"Question","name":"Apakah menu offline Rp20.000 cukup dijual Rp25.000 di GrabFood?","acceptedAnswer":{"@type":"Answer","text":"Pada komisi 25% + PPN 11%, harga Rp25.000 dipotong Rp6.938 sehingga dana bersih hanya Rp18.062 (kurang Rp1.938 dari offline)."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">H</span>
+        <span>HitungDagang</span>
+      </a>
+      <nav class="site-nav" aria-label="Menu utama">
+        <a href="/kalkulator-marketplace/" class="">Marketplace</a><a href="/kalkulator-hpp/" class="">HPP Usaha</a><a href="/kalkulator-ojol/" class="is-active">Markup Ojol</a><a href="/tentang/" class="">Metode</a>
+        <a class="nav-cta" href="/toolkit-excel-umkm/">Toolkit Excel</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      
+      <nav class="breadcrumb" aria-label="Navigasi lokasi"><a href="/">Beranda</a><span aria-hidden="true">/</span> <a href="/kalkulator-ojol/">Markup Ojol</a><span aria-hidden="true">/</span> <span aria-current="page">GrabFood</span></nav>
+      <div class="page-head">
+        <h1>Kalkulator Harga Jual GrabFood Merchant</h1>
+        <p class="page-lead">Komisi GrabFood umumnya berada di kisaran 20%-30% tergantung kontrak dan volume merchant, ditambah komponen PPN atas layanan komisi. Gunakan slider atau kolom input di bawah untuk menyesuaikan angka tepat di kontrak GrabMerchant Anda.</p>
+      </div>
+
+      <section id="calc-ojol" class="calc-grid">
+        <div class="panel">
+          <h2 class="panel-title">Parameter skema komisi</h2>
+          <div class="field-grid">
+            <div class="field">
+              <label for="inp-ojol-offline">Harga jual offline (kasir)</label>
+              <div class="input-wrap">
+                <span class="input-prefix">Rp</span>
+                <input id="inp-ojol-offline" type="number" min="0" step="500" value="20000">
+              </div>
+            </div>
+            <div class="field">
+              <label for="inp-ojol-hpp">HPP / Modal per menu</label>
+              <div class="input-wrap">
+                <span class="input-prefix">Rp</span>
+                <input id="inp-ojol-hpp" type="number" min="0" step="500" value="12000">
+              </div>
+            </div>
+            <div class="field">
+              <label for="inp-ojol-comm">Komisi platform</label>
+              <div class="input-wrap">
+                <input id="inp-ojol-comm" type="number" min="0" max="45" step="0.5" value="25">
+                <span class="input-suffix">%</span>
+              </div>
+            </div>
+            <div class="field">
+              <label for="inp-ojol-ppn">PPN atas komisi</label>
+              <div class="input-wrap">
+                <input id="inp-ojol-ppn" type="number" min="0" max="20" step="0.5" value="11">
+                <span class="input-suffix">%</span>
+              </div>
+            </div>
+            <div class="field">
+              <label for="inp-ojol-fixed">Biaya tetap / transaksi</label>
+              <div class="input-wrap">
+                <span class="input-prefix">Rp</span>
+                <input id="inp-ojol-fixed" type="number" min="0" step="100" value="0">
+              </div>
+            </div>
+            <div class="field">
+              <label for="inp-ojol-promo">Subsidi promo merchant</label>
+              <div class="input-wrap">
+                <span class="input-prefix">Rp</span>
+                <input id="inp-ojol-promo" type="number" min="0" step="500" value="0">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel" aria-live="polite">
+          <h2 class="panel-title">Harga jual ideal &amp; perbandingan</h2>
+          <div class="result-hero">
+            <div class="result-label">Saran harga jual GrabFood</div>
+            <div id="res-ojol-price" class="result-value tabular">Rp0</div>
+            <div class="status-pill status-safe">Komisi efektif <span id="res-ojol-eff-rate">0%</span></div>
+          </div>
+
+          <table class="ledger">
+            <tbody>
+              <tr><td>Potongan komisi + PPN</td><td class="num" id="res-ojol-cut">Rp0</td></tr>
+              <tr><td>Biaya tetap</td><td class="num" id="res-ojol-fixed">Rp0</td></tr>
+              <tr><td>Subsidi promo merchant</td><td class="num" id="res-ojol-promo">Rp0</td></tr>
+              <tr><td>Dana bersih diterima</td><td class="num" id="res-ojol-payout">Rp0</td></tr>
+              <tr><td>Laba offline</td><td class="num" id="res-ojol-offline-profit">Rp0</td></tr>
+              <tr class="ledger-total"><td>Laba bersih di ojol</td><td class="num" id="res-ojol-profit">Rp0</td></tr>
+            </tbody>
+          </table>
+
+          <h3 style="margin:16px 0 6px;font-size:0.94rem">Perbandingan cepat 3 aplikasi</h3>
+          <table class="ledger">
+            <tbody>
+              <tr><td>GoFood (20% + PPN + Rp1.000)</td><td class="num"><strong id="cmp-gf">Rp0</strong></td></tr>
+              <tr><td>GrabFood (25% + PPN)</td><td class="num"><strong id="cmp-gr">Rp0</strong></td></tr>
+              <tr><td>ShopeeFood (20% + PPN)</td><td class="num"><strong id="cmp-sf">Rp0</strong></td></tr>
+            </tbody>
+          </table>
+
+          <div class="result-actions">
+            <button type="button" id="btn-copy-ojol" class="btn btn-secondary btn-sm">Salin ringkasan</button>
+            <span id="copy-feedback-ojol" class="copy-feedback"></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-block panel table-scroll">
+        <h2 class="panel-title">Tabel cepat harga offline vs ojol (Rp15.000 - Rp50.000)</h2>
+        <table class="ledger">
+          <thead>
+            <tr>
+              <th class="num">Harga Offline</th>
+              <th class="num">GoFood (20%+PPN+Rp1rb)</th>
+              <th class="num">GrabFood (25%+PPN)</th>
+              <th class="num">ShopeeFood (20%+PPN)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="num">Rp15.000</td><td class="num">Rp20.600</td><td class="num">Rp20.800</td><td class="num">Rp19.300</td></tr><tr><td class="num">Rp20.000</td><td class="num">Rp27.000</td><td class="num">Rp27.700</td><td class="num">Rp25.800</td></tr><tr><td class="num">Rp25.000</td><td class="num">Rp33.500</td><td class="num">Rp34.700</td><td class="num">Rp32.200</td></tr><tr><td class="num">Rp30.000</td><td class="num">Rp39.900</td><td class="num">Rp41.600</td><td class="num">Rp38.600</td></tr><tr><td class="num">Rp40.000</td><td class="num">Rp52.700</td><td class="num">Rp55.400</td><td class="num">Rp51.500</td></tr><tr><td class="num">Rp50.000</td><td class="num">Rp65.600</td><td class="num">Rp69.300</td><td class="num">Rp64.300</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      
+    <section class="toolkit-cta" aria-label="Rekomendasi Toolkit UMKM">
+      <div>
+        <h2>Ubah sekali, semua harga menu ojol langsung ikut menyesuaikan</h2>
+        <p>Toolkit Excel HitungDagang membantu Anda mengelola resep HPP, markup GoFood/GrabFood/ShopeeFood, dan buku kas harian usaha kuliner.</p>
+      </div>
+      <div class="toolkit-cta-box">
+        <div class="price-row">
+          <span class="price-now tabular">Rp49.000</span>
+          <span class="price-old tabular">Rp99.000</span>
+        </div>
+        <a class="btn btn-primary" href="https://lynk.id/mrizzafr/5pve2nde2dov" target="_blank" rel="noopener">Ambil Toolkit Excel + PDF</a>
+        <a class="sub-link" href="/toolkit-excel-umkm/">Lihat isi 6 sheet &amp; panduan</a>
+      </div>
+    </section>
+  
+
+      <div class="content-split">
+        <section class="panel">
+          <h2 class="panel-title">Tips praktis merchant GrabFood</h2>
+          <ul class="tips-list">
+            <li>Jika kontrak Anda di angka 30%, segera ubah angka komisi menjadi 30 agar perhitungan harga tidak meleset.</li><li>Pisahkan menu eksklusif GrabFood (misal paket combo) untuk menghindari perbandingan harga langsung dengan menu kasir.</li><li>Catat setiap keikutsertaan iklan GrabAds atau voucher co-funded sebagai beban promosi tambahan.</li>
+          </ul>
+        </section>
+        <section class="panel">
+          <h2 class="panel-title">Pertanyaan umum</h2>
+          
+    <div class="faq-list">
+      
+        <details open>
+          <summary>Berapa persen komisi GrabFood terbaru?</summary>
+          <p>Rentang umum di Indonesia berkisar 20% hingga 30% sesuai tipe kemitraan dan negosiasi komersial pada dashboard GrabMerchant.</p>
+        </details>
+        <details>
+          <summary>Bagaimana cara menghitung harga GrabFood agar untung sama dengan offline?</summary>
+          <p>Bagi harga offline Anda dengan (1 - Komisi% x (1 + PPN Komisi%)). Untuk komisi 25% + PPN 11%, pembaginya adalah 0,7225.</p>
+        </details>
+        <details>
+          <summary>Apakah menu offline Rp20.000 cukup dijual Rp25.000 di GrabFood?</summary>
+          <p>Pada komisi 25% + PPN 11%, harga Rp25.000 dipotong Rp6.938 sehingga dana bersih hanya Rp18.062 (kurang Rp1.938 dari offline).</p>
+        </details>
+    </div>
+  
+        </section>
+      </div>
+
+      
+    <section class="section-block">
+      <div class="section-head">
+        <h2>Kalkulator terkait</h2>
+      </div>
+      <div class="link-grid">
+        
+          <a class="link-item" href="/kalkulator-ojol/gofood-umkm/">
+            <strong>Kalkulator Harga Jual GoFood UMKM (Anti Boncos)</strong>
+            <span>GoFood</span>
+          </a>
+          <a class="link-item" href="/kalkulator-ojol/shopeefood-merchant/">
+            <strong>Kalkulator Harga Jual ShopeeFood Merchant</strong>
+            <span>ShopeeFood</span>
+          </a>
+          <a class="link-item" href="/kalkulator-ojol/perbandingan-gofood-grabfood-shopeefood/">
+            <strong>Perbandingan Komisi GoFood vs GrabFood vs ShopeeFood</strong>
+            <span>Perbandingan 3 Aplikasi</span>
+          </a>
+          <a class="link-item" href="/kalkulator-ojol/markup-promo-diskon-ojol/">
+            <strong>Kalkulator Markup Harga Saat Ikut Promo Diskon Ojol</strong>
+            <span>Simulasi Promo Ojol</span>
+          </a>
+          <a class="link-item" href="/kalkulator-hpp/kopi-susu-gula-aren/">
+            <strong>HPP Kopi Susu Gula Aren</strong>
+            <span>Template resep + ojol</span>
+          </a>
+          <a class="link-item" href="/kalkulator-hpp/ayam-geprek/">
+            <strong>HPP Ayam Geprek</strong>
+            <span>Template resep + ojol</span>
+          </a>
+      </div>
+    </section>
+  
+    
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>HitungDagang</h3>
+          <p>Kalkulator gratis HPP, potongan marketplace, dan harga jual ojol untuk UMKM Indonesia.</p>
+        </div>
+        <div>
+          <h3>Kalkulator Marketplace</h3>
+          <ul>
+            <li><a href="/kalkulator-marketplace/">Semua kategori</a></li>
+            <li><a href="/kalkulator-marketplace/shopee-fashion-wanita/">Shopee Fashion</a></li>
+            <li><a href="/kalkulator-marketplace/shopee-skincare-kecantikan/">Shopee Skincare</a></li>
+            <li><a href="/kalkulator-marketplace/tiktok-tokopedia-fashion/">TikTok Shop / Tokopedia</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Kalkulator HPP &amp; Ojol</h3>
+          <ul>
+            <li><a href="/kalkulator-hpp/">Semua HPP usaha</a></li>
+            <li><a href="/kalkulator-hpp/kopi-susu-gula-aren/">HPP Kopi Susu</a></li>
+            <li><a href="/kalkulator-hpp/ayam-geprek/">HPP Ayam Geprek</a></li>
+            <li><a href="/kalkulator-ojol/gofood-umkm/">Markup GoFood</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Produk &amp; Info</h3>
+          <ul>
+            <li><a href="/toolkit-excel-umkm/">Toolkit Excel + PDF</a></li>
+            <li><a href="/tentang/">Metode &amp; disclaimer</a></li>
+            <li><a href="/sitemap.xml">Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Pembaruan data referensi: Desember 2026</span>
+        <span>Periksa tarif terbaru di menu Rincian Penghasilan Seller Centre atau dashboard merchant Anda.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>

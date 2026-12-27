@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kalkulator HPP Mie Ayam Pangsit &amp; Harga Jual Ojol | HitungDagang</title>
+  <meta name="description" content="Hitung HPP Mie Ayam Pangsit per porsi (preset awal Rp10.700) lengkap dengan saran harga offline, GoFood, GrabFood, dan ShopeeFood.">
+  <link rel="canonical" href="https://mrizzafr15.github.io/kalkulator-hpp/mie-ayam/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Kalkulator HPP Mie Ayam Pangsit &amp; Harga Jual Ojol | HitungDagang">
+  <meta property="og:description" content="Hitung HPP Mie Ayam Pangsit per porsi (preset awal Rp10.700) lengkap dengan saran harga offline, GoFood, GrabFood, dan ShopeeFood.">
+  <meta property="og:url" content="https://mrizzafr15.github.io/kalkulator-hpp/mie-ayam/">
+  <meta property="og:site_name" content="HitungDagang">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Kalkulator HPP Mie Ayam Pangsit & Harga Jual Ojol","description":"Hitung HPP Mie Ayam Pangsit per porsi (preset awal Rp10.700) lengkap dengan saran harga offline, GoFood, GrabFood, dan ShopeeFood.","url":"https://mrizzafr15.github.io/kalkulator-hpp/mie-ayam/","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"IDR"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Beranda","item":"https://mrizzafr15.github.io/"},{"@type":"ListItem","position":2,"name":"HPP Usaha","item":"https://mrizzafr15.github.io/kalkulator-hpp/"},{"@type":"ListItem","position":3,"name":"Mie Ayam Pangsit"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Berapa HPP standar 1 porsi mie ayam pangsit?","acceptedAnswer":{"@type":"Answer","text":"Rata-rata Rp9.500 hingga Rp12.000 per porsi takeaway termasuk kemasan mangkuk dan sumpit."}},{"@type":"Question","name":"Apakah harga makan di tempat harus sama dengan bungkus?","acceptedAnswer":{"@type":"Answer","text":"Tidak harus. Jika biaya kemasan mencapai Rp1.300, Anda wajar menambah Rp1.000-Rp2.000 khusus pesanan takeaway."}},{"@type":"Question","name":"Berapa margin aman usaha mie ayam?","acceptedAnswer":{"@type":"Answer","text":"Target 30%-40% per porsi umumnya cukup sehat untuk menutup sewa lapak dan gaji karyawan."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">H</span>
+        <span>HitungDagang</span>
+      </a>
+      <nav class="site-nav" aria-label="Menu utama">
+        <a href="/kalkulator-marketplace/" class="">Marketplace</a><a href="/kalkulator-hpp/" class="is-active">HPP Usaha</a><a href="/kalkulator-ojol/" class="">Markup Ojol</a><a href="/tentang/" class="">Metode</a>
+        <a class="nav-cta" href="/toolkit-excel-umkm/">Toolkit Excel</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      
+      <nav class="breadcrumb" aria-label="Navigasi lokasi"><a href="/">Beranda</a><span aria-hidden="true">/</span> <a href="/kalkulator-hpp/">HPP Usaha</a><span aria-hidden="true">/</span> <span aria-current="page">Mie Ayam Pangsit</span></nav>
+      <div class="page-head">
+        <h1>Kalkulator HPP Mie Ayam Pangsit &amp; Harga Jual Ojol</h1>
+        <p class="page-lead">Mie ayam adalah kuliner favorit segala usia dengan repeat order stabil. Pisahkan biaya makan di tempat vs takeaway dan ojol agar keuntungan per mangkuk selalu jelas.</p>
+      </div>
+
+      <section id="calc-hpp" class="calc-grid"
+        data-unit="porsi"
+        data-ingredients='[{&quot;name&quot;:&quot;Mie Telur Basah (120 gr)&quot;,&quot;cost&quot;:2200},{&quot;name&quot;:&quot;Topping Ayam Kecap Jamur&quot;,&quot;cost&quot;:3600},{&quot;name&quot;:&quot;Sawi, Daun Bawang &amp; Pangsit&quot;,&quot;cost&quot;:1400},{&quot;name&quot;:&quot;Minyak Ayam, Kecap &amp; Kaldu&quot;,&quot;cost&quot;:1100},{&quot;name&quot;:&quot;Bowl Takeaway + Kantong + Sumpit&quot;,&quot;cost&quot;:1300},{&quot;name&quot;:&quot;Gas &amp; Tenaga&quot;,&quot;cost&quot;:1100}]'>
+
+        <div class="panel">
+          <h2 class="panel-title">Komponen bahan, kemasan &amp; overhead</h2>
+          <div id="ing-list" class="ing-list"></div>
+          <button type="button" id="btn-add-ing" class="btn btn-secondary btn-sm">+ Tambah baris bahan</button>
+
+          <div class="field-grid" style="margin-top:16px">
+            <div class="field">
+              <label for="inp-yield">Hasil jadi (porsi)</label>
+              <input id="inp-yield" class="plain-input tabular" type="number" min="1" step="1" value="1">
+              <span class="field-hint">Isi 1 jika biaya di atas sudah per porsi.</span>
+            </div>
+            <div class="field">
+              <label for="inp-hpp-margin">Target margin offline</label>
+              <div class="input-wrap">
+                <input id="inp-hpp-margin" type="number" min="5" max="75" step="1" value="30">
+                <span class="input-suffix">%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel" aria-live="polite">
+          <h2 class="panel-title">Hasil HPP &amp; saran harga jual</h2>
+          <div class="result-hero">
+            <div class="result-label">Saran harga jual offline</div>
+            <div id="res-offline-price" class="result-value tabular">Rp0</div>
+            <div id="res-unit-pill" class="status-pill status-safe">Margin 30%</div>
+          </div>
+
+          <table class="ledger">
+            <tbody>
+              <tr><td>Total biaya 1 batch</td><td class="num" id="res-hpp-batch">Rp0</td></tr>
+              <tr><td><strong>HPP per porsi</strong></td><td class="num"><strong id="res-hpp-unit">Rp0</strong></td></tr>
+              <tr><td>Laba bersih offline / porsi</td><td class="num" id="res-offline-profit">Rp0</td></tr>
+              <tr><td>Saran harga GoFood (20% + PPN 11% + Rp1rb)</td><td class="num"><strong id="res-gf-price">Rp0</strong></td></tr>
+              <tr><td>Saran harga GrabFood (25% + PPN 11%)</td><td class="num"><strong id="res-gr-price">Rp0</strong></td></tr>
+              <tr><td>Saran harga ShopeeFood (20% + PPN 11%)</td><td class="num"><strong id="res-sf-price">Rp0</strong></td></tr>
+            </tbody>
+          </table>
+
+          <div class="result-actions">
+            <button type="button" id="btn-copy-hpp" class="btn btn-secondary btn-sm">Salin ringkasan</button>
+            <span id="copy-feedback-hpp" class="copy-feedback"></span>
+          </div>
+        </div>
+      </section>
+
+      
+    <section class="toolkit-cta" aria-label="Rekomendasi Toolkit UMKM">
+      <div>
+        <h2>Simpan resep Mie Ayam Pangsit + seluruh menu lain dalam satu workbook</h2>
+        <p>Selain Kalkulator HPP 25 baris menu, Toolkit Excel HitungDagang sudah dilengkapi Kontrol Stok Bahan dengan peringatan otomatis saat perlu restock.</p>
+      </div>
+      <div class="toolkit-cta-box">
+        <div class="price-row">
+          <span class="price-now tabular">Rp49.000</span>
+          <span class="price-old tabular">Rp99.000</span>
+        </div>
+        <a class="btn btn-primary" href="https://lynk.id/mrizzafr/5pve2nde2dov" target="_blank" rel="noopener">Ambil Toolkit Excel + PDF</a>
+        <a class="sub-link" href="/toolkit-excel-umkm/">Lihat isi 6 sheet &amp; panduan</a>
+      </div>
+    </section>
+  
+
+      <div class="content-split">
+        <section class="panel">
+          <h2 class="panel-title">Tips harga &amp; efisiensi Mie Ayam Pangsit</h2>
+          <ul class="tips-list">
+            <li>Tawarkan add-on bakso urat atau ceker Rp3.000-Rp5.000 karena biaya operasionalnya nyaris nol.</li><li>Giling mie sendiri ketika penjualan harian stabil di atas 80 porsi untuk memangkas HPP mie.</li><li>Bungkus kuah dan mie secara terpisah pada pesanan ojol agar mie tidak mengembang.</li>
+          </ul>
+        </section>
+        <section class="panel">
+          <h2 class="panel-title">Pertanyaan umum</h2>
+          
+    <div class="faq-list">
+      
+        <details open>
+          <summary>Berapa HPP standar 1 porsi mie ayam pangsit?</summary>
+          <p>Rata-rata Rp9.500 hingga Rp12.000 per porsi takeaway termasuk kemasan mangkuk dan sumpit.</p>
+        </details>
+        <details>
+          <summary>Apakah harga makan di tempat harus sama dengan bungkus?</summary>
+          <p>Tidak harus. Jika biaya kemasan mencapai Rp1.300, Anda wajar menambah Rp1.000-Rp2.000 khusus pesanan takeaway.</p>
+        </details>
+        <details>
+          <summary>Berapa margin aman usaha mie ayam?</summary>
+          <p>Target 30%-40% per porsi umumnya cukup sehat untuk menutup sewa lapak dan gaji karyawan.</p>
+        </details>
+    </div>
+  
+        </section>
+      </div>
+
+      
+      
+    <section class="section-block">
+      <div class="section-head">
+        <h2>Kalkulator terkait</h2>
+      </div>
+      <div class="link-grid">
+        
+          <a class="link-item" href="/kalkulator-hpp/nasi-goreng/">
+            <strong>HPP Nasi Goreng Kampung / Spesial</strong>
+            <span>Per porsi</span>
+          </a>
+          <a class="link-item" href="/kalkulator-hpp/martabak-manis/">
+            <strong>HPP Martabak Manis (Terang Bulan)</strong>
+            <span>Per loyang</span>
+          </a>
+          <a class="link-item" href="/kalkulator-hpp/rice-bowl/">
+            <strong>HPP Rice Bowl Beef / Chicken Teriyaki</strong>
+            <span>Per bowl</span>
+          </a>
+          <a class="link-item" href="/kalkulator-hpp/pisang-nugget/">
+            <strong>HPP Pisang Nugget Crispy</strong>
+            <span>Per box (isi 8)</span>
+          </a>
+          <a class="link-item" href="/kalkulator-ojol/gofood-umkm/">
+            <strong>Kalkulator GoFood UMKM</strong>
+            <span>Markup komisi 20% + Rp1.000</span>
+          </a>
+          <a class="link-item" href="/kalkulator-marketplace/shopee-makanan-minuman/">
+            <strong>Shopee Makanan &amp; Minuman</strong>
+            <span>Potongan admin 10%</span>
+          </a>
+      </div>
+    </section>
+  
+
+      <p class="disclaimer">Catatan: Harga bahan baku awal adalah perkiraan umum pasar Indonesia dan berbeda antar kota/supplier. Ganti langsung angka di sebelah kiri sesuai nota belanja Anda.</p>
+    
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>HitungDagang</h3>
+          <p>Kalkulator gratis HPP, potongan marketplace, dan harga jual ojol untuk UMKM Indonesia.</p>
+        </div>
+        <div>
+          <h3>Kalkulator Marketplace</h3>
+          <ul>
+            <li><a href="/kalkulator-marketplace/">Semua kategori</a></li>
+            <li><a href="/kalkulator-marketplace/shopee-fashion-wanita/">Shopee Fashion</a></li>
+            <li><a href="/kalkulator-marketplace/shopee-skincare-kecantikan/">Shopee Skincare</a></li>
+            <li><a href="/kalkulator-marketplace/tiktok-tokopedia-fashion/">TikTok Shop / Tokopedia</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Kalkulator HPP &amp; Ojol</h3>
+          <ul>
+            <li><a href="/kalkulator-hpp/">Semua HPP usaha</a></li>
+            <li><a href="/kalkulator-hpp/kopi-susu-gula-aren/">HPP Kopi Susu</a></li>
+            <li><a href="/kalkulator-hpp/ayam-geprek/">HPP Ayam Geprek</a></li>
+            <li><a href="/kalkulator-ojol/gofood-umkm/">Markup GoFood</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Produk &amp; Info</h3>
+          <ul>
+            <li><a href="/toolkit-excel-umkm/">Toolkit Excel + PDF</a></li>
+            <li><a href="/tentang/">Metode &amp; disclaimer</a></li>
+            <li><a href="/sitemap.xml">Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Pembaruan data referensi: Desember 2026</span>
+        <span>Periksa tarif terbaru di menu Rincian Penghasilan Seller Centre atau dashboard merchant Anda.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>
