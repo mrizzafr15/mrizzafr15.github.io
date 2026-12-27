@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kalkulator BEP &amp; Balik Modal Barbershop | HitungDagang</title>
+  <meta name="description" content="Hitung BEP bulanan dan estimasi balik modal Barbershop / Pangkas Rambut. Masukkan investasi awal, biaya tetap, harga jual, dan biaya variabel per kepala.">
+  <link rel="canonical" href="https://mrizzafr15.github.io/kalkulator-bep-roas/bep-barbershop/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Kalkulator BEP &amp; Balik Modal Barbershop | HitungDagang">
+  <meta property="og:description" content="Hitung BEP bulanan dan estimasi balik modal Barbershop / Pangkas Rambut. Masukkan investasi awal, biaya tetap, harga jual, dan biaya variabel per kepala.">
+  <meta property="og:url" content="https://mrizzafr15.github.io/kalkulator-bep-roas/bep-barbershop/">
+  <meta property="og:site_name" content="HitungDagang">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Kalkulator BEP & Balik Modal Barbershop","description":"Hitung BEP bulanan dan estimasi balik modal Barbershop / Pangkas Rambut. Masukkan investasi awal, biaya tetap, harga jual, dan biaya variabel per kepala.","url":"https://mrizzafr15.github.io/kalkulator-bep-roas/bep-barbershop/","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"IDR"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Beranda","item":"https://mrizzafr15.github.io/"},{"@type":"ListItem","position":2,"name":"BEP & ROAS","item":"https://mrizzafr15.github.io/kalkulator-bep-roas/"},{"@type":"ListItem","position":3,"name":"Barbershop / Pangkas Rambut"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Berapa kepala per hari supaya barbershop tidak rugi?","acceptedAnswer":{"@type":"Answer","text":"Pada biaya tetap Rp7,2 juta/bulan dan sisa kontribusi Rp21.500/kepala, titik impas berada di sekitar 335 kepala/bulan atau ~12 kepala/hari."}},{"@type":"Question","name":"Bagaimana jika kapster digaji tetap bulanan bukan bagi hasil?","acceptedAnswer":{"@type":"Answer","text":"Masukkan gaji tetapnya ke kolom Biaya Tetap Bulanan dan kurangi Biaya Variabel per Kepala hanya untuk tisu, silet, dan sampo."}},{"@type":"Question","name":"Kapan rata-rata barbershop pemula balik modal?","acceptedAnswer":{"@type":"Answer","text":"Dengan renovasi hemat dan trafik stabil 14-18 kepala/hari, umumnya sekitar 4-10 bulan."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">H</span>
+        <span>HitungDagang</span>
+      </a>
+      <nav class="site-nav" aria-label="Menu utama">
+        <a href="/kalkulator-marketplace/" class="">Marketplace</a><a href="/kalkulator-hpp/" class="">HPP Usaha</a><a href="/kalkulator-ojol/" class="">Markup Ojol</a><a href="/kalkulator-bep-roas/" class="is-active">BEP &amp; ROAS</a><a href="/panduan/" class="">Panduan</a>
+        <a class="nav-cta" href="/toolkit-excel-umkm/">Toolkit Excel</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      
+      <nav class="breadcrumb" aria-label="Navigasi lokasi"><a href="/">Beranda</a><span aria-hidden="true">/</span> <a href="/kalkulator-bep-roas/">BEP &amp; ROAS</a><span aria-hidden="true">/</span> <span aria-current="page">Barbershop / Pangkas Rambut</span></nav>
+      <div class="page-head">
+        <h1>Kalkulator BEP &amp; Balik Modal Barbershop</h1>
+        <p class="page-lead">Pada bisnis barbershop, komisi bagi hasil kapster per kepala biasanya menjadi biaya variabel terbesar di luar sewa tempat. Hitung target kepala harian agar investasi kursi, renovasi, dan clipper cepat kembali.</p>
+      </div>
+
+      
+      <section id="calc-bep" class="calc-grid" data-unit="kepala">
+        <div class="panel">
+          <h2 class="panel-title">Input modal &amp; biaya usaha</h2>
+          <div class="field-grid">
+            <div class="field field-full">
+              <label for="inp-bep-invest">Total investasi awal (alat, renovasi, stok awal)</label>
+              <div class="input-wrap">
+                <span class="input-prefix">Rp</span>
+                <input id="inp-bep-invest" type="number" min="0" step="500000" value="30000000">
+              </div>
+            </div>
+            <div class="field">
+              <label for="inp-bep-fixed">Biaya tetap / bulan</label>
+              <div class="input-wrap">
+                <span class="input-prefix">Rp</span>
+                <input id="inp-bep-fixed" type="number" min="0" step="100000" value="7200000">
+              </div>
+              <span class="field-hint">Sewa, gaji tetap, listrik dasar, internet.</span>
+            </div>
+            <div class="field">
+              <label for="inp-bep-daily">Estimasi terjual / hari</label>
+              <div class="input-wrap">
+                <input id="inp-bep-daily" type="number" min="0" step="1" value="14">
+                <span class="input-suffix">kepala</span>
+              </div>
+            </div>
+            <div class="field">
+              <label for="inp-bep-price">Harga jual / kepala</label>
+              <div class="input-wrap">
+                <span class="input-prefix">Rp</span>
+                <input id="inp-bep-price" type="number" min="0" step="500" value="35000">
+              </div>
+            </div>
+            <div class="field">
+              <label for="inp-bep-var">Biaya variabel / kepala</label>
+              <div class="input-wrap">
+                <span class="input-prefix">Rp</span>
+                <input id="inp-bep-var" type="number" min="0" step="500" value="13500">
+              </div>
+              <span class="field-hint">HPP bahan, kemasan, komisi/potongan per unit.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel" aria-live="polite">
+          <h2 class="panel-title">Titik impas &amp; balik modal</h2>
+          <div class="result-hero">
+            <div class="result-label">BEP operasional per bulan</div>
+            <div id="res-bep-unit" class="result-value tabular">0 kepala</div>
+            <div id="res-bep-pill" class="status-pill status-safe">Menghitung...</div>
+          </div>
+          <table class="ledger">
+            <tbody>
+              <tr><td>Minimal penjualan per hari</td><td class="num"><strong id="res-bep-daily">-</strong></td></tr>
+              <tr><td>Margin kontribusi / kepala</td><td class="num" id="res-bep-contrib">Rp0</td></tr>
+              <tr><td>BEP omzet per bulan</td><td class="num" id="res-bep-rev">Rp0</td></tr>
+              <tr><td>Estimasi omzet bulanan (30 hr)</td><td class="num" id="res-bep-est-rev">Rp0</td></tr>
+              <tr class="ledger-total"><td>Estimasi laba bersih / bulan</td><td class="num" id="res-bep-profit">Rp0</td></tr>
+              <tr><td>Estimasi balik modal</td><td class="num"><strong id="res-bep-payback">-</strong></td></tr>
+            </tbody>
+          </table>
+          <div class="result-actions">
+            <button type="button" id="btn-copy-bep" class="btn btn-secondary btn-sm">Salin ringkasan</button>
+            <span id="copy-feedback-bep" class="copy-feedback"></span>
+          </div>
+        </div>
+      </section>
+
+      
+    <section class="toolkit-cta" aria-label="Rekomendasi Toolkit UMKM">
+      <div>
+        <h2>Simpan semua angka keuangan &amp; pantau laba bulanan secara otomatis</h2>
+        <p>Toolkit Excel HitungDagang menggabungkan Kalkulator HPP, Simulasi 25 SKU Marketplace, Arus Kas 100 baris, Stok Bahan, dan Dashboard Grafik dalam 1 file.</p>
+      </div>
+      <div class="toolkit-cta-box">
+        <div class="price-row">
+          <span class="price-now tabular">Rp49.000</span>
+          <span class="price-old tabular">Rp99.000</span>
+        </div>
+        <a class="btn btn-primary" href="https://lynk.id/mrizzafr/5pve2nde2dov" target="_blank" rel="noopener">Ambil Toolkit Excel + PDF</a>
+        <a class="sub-link" href="/toolkit-excel-umkm/">Lihat isi 6 sheet &amp; panduan</a>
+      </div>
+    </section>
+  
+
+      <div class="content-split">
+        <section class="panel">
+          <h2 class="panel-title">Tips praktis</h2>
+          <ul class="tips-list">
+            <li>Tawarkan add-on cuci rambut, creambath, atau jual pomade untuk menaikkan rata-rata omzet per pelanggan.</li><li>Pastikan rasio bagi hasil kapster (mis. 30%-40% per kepala) dihitung di kolom biaya variabel.</li><li>Gunakan sistem pengingat atau booking sederhana agar kursi tidak kosong di hari kerja siang.</li>
+          </ul>
+        </section>
+        <section class="panel">
+          <h2 class="panel-title">Pertanyaan umum</h2>
+          
+    <div class="faq-list">
+      
+        <details open>
+          <summary>Berapa kepala per hari supaya barbershop tidak rugi?</summary>
+          <p>Pada biaya tetap Rp7,2 juta/bulan dan sisa kontribusi Rp21.500/kepala, titik impas berada di sekitar 335 kepala/bulan atau ~12 kepala/hari.</p>
+        </details>
+        <details>
+          <summary>Bagaimana jika kapster digaji tetap bulanan bukan bagi hasil?</summary>
+          <p>Masukkan gaji tetapnya ke kolom Biaya Tetap Bulanan dan kurangi Biaya Variabel per Kepala hanya untuk tisu, silet, dan sampo.</p>
+        </details>
+        <details>
+          <summary>Kapan rata-rata barbershop pemula balik modal?</summary>
+          <p>Dengan renovasi hemat dan trafik stabil 14-18 kepala/hari, umumnya sekitar 4-10 bulan.</p>
+        </details>
+    </div>
+  
+        </section>
+      </div>
+
+      
+    <section class="section-block">
+      <div class="section-head">
+        <h2>Kalkulator terkait</h2>
+      </div>
+      <div class="link-grid">
+        
+          <a class="link-item" href="/kalkulator-bep-roas/bep-kedai-kopi/">
+            <strong>Kalkulator BEP &amp; Balik Modal Kedai Kopi</strong>
+            <span>Kedai Kopi / Coffee Shop</span>
+          </a>
+          <a class="link-item" href="/kalkulator-bep-roas/bep-warung-makan/">
+            <strong>Kalkulator BEP &amp; Balik Modal Warung Makan</strong>
+            <span>Warung Makan / Warteg / Geprek</span>
+          </a>
+          <a class="link-item" href="/kalkulator-bep-roas/bep-booth-minuman/">
+            <strong>Kalkulator BEP &amp; Balik Modal Booth Minuman</strong>
+            <span>Booth Minuman / Es Teh / Thai Tea</span>
+          </a>
+          <a class="link-item" href="/kalkulator-bep-roas/bep-toko-online-fashion/">
+            <strong>Kalkulator BEP Toko Online Fashion (Shopee / TikTok)</strong>
+            <span>Toko Online Fashion</span>
+          </a>
+          <a class="link-item" href="/panduan/cara-menghitung-bep-balik-modal-usaha/">
+            <strong>Panduan BEP Usaha</strong>
+            <span>Rumus + contoh</span>
+          </a>
+          <a class="link-item" href="/panduan/cara-hitung-roas-minimal-shopee-tiktok-ads/">
+            <strong>Panduan ROAS Minimal</strong>
+            <span>Anti boncos iklan</span>
+          </a>
+      </div>
+    </section>
+  
+    
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>HitungDagang</h3>
+          <p>Kalkulator gratis HPP, potongan marketplace, dan harga jual ojol untuk UMKM Indonesia.</p>
+        </div>
+        <div>
+          <h3>Kalkulator Marketplace</h3>
+          <ul>
+            <li><a href="/kalkulator-marketplace/">Semua 40 kategori</a></li>
+            <li><a href="/kalkulator-marketplace/shopee-fashion-wanita/">Shopee Fashion</a></li>
+            <li><a href="/kalkulator-marketplace/tiktok-tokopedia-fashion/">TikTok Shop / Tokopedia</a></li>
+            <li><a href="/kalkulator-marketplace/lazada-fashion-wanita/">Lazada Fashion</a></li>
+            <li><a href="/kalkulator-marketplace/blibli-fashion-muslim/">Blibli Fashion</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>HPP, Ojol &amp; BEP</h3>
+          <ul>
+            <li><a href="/kalkulator-hpp/">Semua 50 HPP usaha</a></li>
+            <li><a href="/kalkulator-ojol/">Markup GoFood / Grab / ShopeeFood</a></li>
+            <li><a href="/kalkulator-bep-roas/">BEP &amp; ROAS (15 alat)</a></li>
+            <li><a href="/panduan/">Panduan UMKM (12 artikel)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Produk &amp; Info</h3>
+          <ul>
+            <li><a href="/toolkit-excel-umkm/">Toolkit Excel + PDF</a></li>
+            <li><a href="/tentang/">Metode &amp; disclaimer</a></li>
+            <li><a href="/sitemap.xml">Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Pembaruan data referensi: Desember 2026</span>
+        <span>Periksa tarif terbaru di menu Rincian Penghasilan Seller Centre atau dashboard merchant Anda.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>

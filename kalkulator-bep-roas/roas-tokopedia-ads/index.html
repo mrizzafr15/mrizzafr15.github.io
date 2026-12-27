@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kalkulator ROAS Minimal &amp; Margin Iklan Tokopedia | HitungDagang</title>
+  <meta name="description" content="Hitung Break-Even ROAS, CPA Max, dan laba bersih setelah iklan untuk Tokopedia Ads.">
+  <link rel="canonical" href="https://mrizzafr15.github.io/kalkulator-bep-roas/roas-tokopedia-ads/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Kalkulator ROAS Minimal &amp; Margin Iklan Tokopedia | HitungDagang">
+  <meta property="og:description" content="Hitung Break-Even ROAS, CPA Max, dan laba bersih setelah iklan untuk Tokopedia Ads.">
+  <meta property="og:url" content="https://mrizzafr15.github.io/kalkulator-bep-roas/roas-tokopedia-ads/">
+  <meta property="og:site_name" content="HitungDagang">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Kalkulator ROAS Minimal & Margin Iklan Tokopedia","description":"Hitung Break-Even ROAS, CPA Max, dan laba bersih setelah iklan untuk Tokopedia Ads.","url":"https://mrizzafr15.github.io/kalkulator-bep-roas/roas-tokopedia-ads/","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"IDR"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Beranda","item":"https://mrizzafr15.github.io/"},{"@type":"ListItem","position":2,"name":"BEP & ROAS","item":"https://mrizzafr15.github.io/kalkulator-bep-roas/"},{"@type":"ListItem","position":3,"name":"Tokopedia Ads"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Kenapa ROAS iklan Tokopedia terlihat tinggi tapi saldo kas tidak bertambah?","acceptedAnswer":{"@type":"Answer","text":"Periksa apakah margin produk sudah cukup menutup gabungan HPP, packing, komisi platform, komisi dinamis, dan biaya proses Rp1.250."}},{"@type":"Question","name":"Berapa target ROAS minimal untuk margin kotor 30%?","acceptedAnswer":{"@type":"Answer","text":"Jika potongan platform 12,5% mengurangi margin sebelum iklan menjadi ~17,5%, Anda butuh ROAS minimal sekitar 5,7x hanya untuk impas."}},{"@type":"Question","name":"Apa tindakan cepat jika margin sebelum iklan terlalu tipis?","acceptedAnswer":{"@type":"Answer","text":"Fokus optimasi trafik organik judul/foto SEO atau buat paket bundling agar nilai rupiah transaksi naik."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">H</span>
+        <span>HitungDagang</span>
+      </a>
+      <nav class="site-nav" aria-label="Menu utama">
+        <a href="/kalkulator-marketplace/" class="">Marketplace</a><a href="/kalkulator-hpp/" class="">HPP Usaha</a><a href="/kalkulator-ojol/" class="">Markup Ojol</a><a href="/kalkulator-bep-roas/" class="is-active">BEP &amp; ROAS</a><a href="/panduan/" class="">Panduan</a>
+        <a class="nav-cta" href="/toolkit-excel-umkm/">Toolkit Excel</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      
+      <nav class="breadcrumb" aria-label="Navigasi lokasi"><a href="/">Beranda</a><span aria-hidden="true">/</span> <a href="/kalkulator-bep-roas/">BEP &amp; ROAS</a><span aria-hidden="true">/</span> <span aria-current="page">Tokopedia Ads</span></nav>
+      <div class="page-head">
+        <h1>Kalkulator ROAS Minimal &amp; Margin Iklan Tokopedia</h1>
+        <p class="page-lead">Uji apakah performa iklan pencarian dan promosi di Tokopedia benar-benar menyisakan laba bersih setelah komisi platform dan komisi dinamis.</p>
+      </div>
+
+      
+      <section id="calc-roas" class="calc-grid">
+        <div class="panel">
+          <h2 class="panel-title">Input harga, biaya &amp; iklan</h2>
+          <div class="field-grid">
+            <div class="field">
+              <label for="inp-roas-price">Harga jual bersih</label>
+              <div class="input-wrap">
+                <span class="input-prefix">Rp</span>
+                <input id="inp-roas-price" type="number" min="0" step="1000" value="125000">
+              </div>
+            </div>
+            <div class="field">
+              <label for="inp-roas-cost">HPP + packing / order</label>
+              <div class="input-wrap">
+                <span class="input-prefix">Rp</span>
+                <input id="inp-roas-cost" type="number" min="0" step="1000" value="68000">
+              </div>
+            </div>
+            <div class="field">
+              <label for="inp-roas-fee">Potongan platform / affiliate</label>
+              <div class="input-wrap">
+                <input id="inp-roas-fee" type="number" min="0" max="60" step="0.5" value="12.5">
+                <span class="input-suffix">%</span>
+              </div>
+            </div>
+            <div class="field">
+              <label for="inp-roas-ad">Biaya iklan / order (CPA)</label>
+              <div class="input-wrap">
+                <span class="input-prefix">Rp</span>
+                <input id="inp-roas-ad" type="number" min="0" step="500" value="16000">
+              </div>
+            </div>
+            <div class="field field-full">
+              <label for="inp-roas-orders">Target / jumlah pesanan per bulan</label>
+              <div class="input-wrap">
+                <input id="inp-roas-orders" type="number" min="0" step="10" value="90">
+                <span class="input-suffix">order</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel" aria-live="polite">
+          <h2 class="panel-title">Batas ROAS &amp; profit bersih</h2>
+          <div class="result-hero">
+            <div class="result-label">Break-Even ROAS (minimal impas)</div>
+            <div id="res-roas-be" class="result-value tabular">0x</div>
+            <div id="res-roas-pill" class="status-pill status-safe">Menghitung...</div>
+          </div>
+          <table class="ledger">
+            <tbody>
+              <tr><td>Potongan platform / affiliate</td><td class="num" id="res-roas-fee">Rp0</td></tr>
+              <tr><td>Laba sebelum iklan / order</td><td class="num" id="res-roas-pread">Rp0</td></tr>
+              <tr><td>Batas iklan maks / order (CPA Max)</td><td class="num"><strong id="res-roas-cpamax">Rp0</strong></td></tr>
+              <tr><td>ROAS aktual saat ini</td><td class="num"><strong id="res-roas-actual">-</strong></td></tr>
+              <tr class="ledger-total"><td>Laba bersih / order stlh iklan</td><td class="num" id="res-roas-net">Rp0</td></tr>
+              <tr><td>Total biaya iklan / bulan</td><td class="num" id="res-roas-monthly-ad">Rp0</td></tr>
+              <tr><td>Estimasi laba bersih / bulan</td><td class="num"><strong id="res-roas-monthly-profit">Rp0</strong></td></tr>
+            </tbody>
+          </table>
+          <div class="result-actions">
+            <button type="button" id="btn-copy-roas" class="btn btn-secondary btn-sm">Salin ringkasan</button>
+            <span id="copy-feedback-roas" class="copy-feedback"></span>
+          </div>
+        </div>
+      </section>
+
+      
+    <section class="toolkit-cta" aria-label="Rekomendasi Toolkit UMKM">
+      <div>
+        <h2>Simpan semua angka keuangan &amp; pantau laba bulanan secara otomatis</h2>
+        <p>Toolkit Excel HitungDagang menggabungkan Kalkulator HPP, Simulasi 25 SKU Marketplace, Arus Kas 100 baris, Stok Bahan, dan Dashboard Grafik dalam 1 file.</p>
+      </div>
+      <div class="toolkit-cta-box">
+        <div class="price-row">
+          <span class="price-now tabular">Rp49.000</span>
+          <span class="price-old tabular">Rp99.000</span>
+        </div>
+        <a class="btn btn-primary" href="https://lynk.id/mrizzafr/5pve2nde2dov" target="_blank" rel="noopener">Ambil Toolkit Excel + PDF</a>
+        <a class="sub-link" href="/toolkit-excel-umkm/">Lihat isi 6 sheet &amp; panduan</a>
+      </div>
+    </section>
+  
+
+      <div class="content-split">
+        <section class="panel">
+          <h2 class="panel-title">Tips praktis</h2>
+          <ul class="tips-list">
+            <li>Prioritaskan kata kunci spesifik (high intent) dibanding kata kunci umum yang menguras klik tanpa pembelian.</li><li>Evaluasi ROAS per SKU, bukan rata-rata seluruh toko, agar produk merugi tidak tertutup oleh produk laris.</li><li>Perhitungkan batas maksimal Rp60.000 komisi dinamis bila Anda menjual barang elektronik bernilai tinggi.</li>
+          </ul>
+        </section>
+        <section class="panel">
+          <h2 class="panel-title">Pertanyaan umum</h2>
+          
+    <div class="faq-list">
+      
+        <details open>
+          <summary>Kenapa ROAS iklan Tokopedia terlihat tinggi tapi saldo kas tidak bertambah?</summary>
+          <p>Periksa apakah margin produk sudah cukup menutup gabungan HPP, packing, komisi platform, komisi dinamis, dan biaya proses Rp1.250.</p>
+        </details>
+        <details>
+          <summary>Berapa target ROAS minimal untuk margin kotor 30%?</summary>
+          <p>Jika potongan platform 12,5% mengurangi margin sebelum iklan menjadi ~17,5%, Anda butuh ROAS minimal sekitar 5,7x hanya untuk impas.</p>
+        </details>
+        <details>
+          <summary>Apa tindakan cepat jika margin sebelum iklan terlalu tipis?</summary>
+          <p>Fokus optimasi trafik organik judul/foto SEO atau buat paket bundling agar nilai rupiah transaksi naik.</p>
+        </details>
+    </div>
+  
+        </section>
+      </div>
+
+      
+    <section class="section-block">
+      <div class="section-head">
+        <h2>Kalkulator terkait</h2>
+      </div>
+      <div class="link-grid">
+        
+          <a class="link-item" href="/kalkulator-bep-roas/bep-kedai-kopi/">
+            <strong>Kalkulator BEP &amp; Balik Modal Kedai Kopi</strong>
+            <span>Kedai Kopi / Coffee Shop</span>
+          </a>
+          <a class="link-item" href="/kalkulator-bep-roas/bep-warung-makan/">
+            <strong>Kalkulator BEP &amp; Balik Modal Warung Makan</strong>
+            <span>Warung Makan / Warteg / Geprek</span>
+          </a>
+          <a class="link-item" href="/kalkulator-bep-roas/bep-booth-minuman/">
+            <strong>Kalkulator BEP &amp; Balik Modal Booth Minuman</strong>
+            <span>Booth Minuman / Es Teh / Thai Tea</span>
+          </a>
+          <a class="link-item" href="/kalkulator-bep-roas/bep-toko-online-fashion/">
+            <strong>Kalkulator BEP Toko Online Fashion (Shopee / TikTok)</strong>
+            <span>Toko Online Fashion</span>
+          </a>
+          <a class="link-item" href="/panduan/cara-menghitung-bep-balik-modal-usaha/">
+            <strong>Panduan BEP Usaha</strong>
+            <span>Rumus + contoh</span>
+          </a>
+          <a class="link-item" href="/panduan/cara-hitung-roas-minimal-shopee-tiktok-ads/">
+            <strong>Panduan ROAS Minimal</strong>
+            <span>Anti boncos iklan</span>
+          </a>
+      </div>
+    </section>
+  
+    
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>HitungDagang</h3>
+          <p>Kalkulator gratis HPP, potongan marketplace, dan harga jual ojol untuk UMKM Indonesia.</p>
+        </div>
+        <div>
+          <h3>Kalkulator Marketplace</h3>
+          <ul>
+            <li><a href="/kalkulator-marketplace/">Semua 40 kategori</a></li>
+            <li><a href="/kalkulator-marketplace/shopee-fashion-wanita/">Shopee Fashion</a></li>
+            <li><a href="/kalkulator-marketplace/tiktok-tokopedia-fashion/">TikTok Shop / Tokopedia</a></li>
+            <li><a href="/kalkulator-marketplace/lazada-fashion-wanita/">Lazada Fashion</a></li>
+            <li><a href="/kalkulator-marketplace/blibli-fashion-muslim/">Blibli Fashion</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>HPP, Ojol &amp; BEP</h3>
+          <ul>
+            <li><a href="/kalkulator-hpp/">Semua 50 HPP usaha</a></li>
+            <li><a href="/kalkulator-ojol/">Markup GoFood / Grab / ShopeeFood</a></li>
+            <li><a href="/kalkulator-bep-roas/">BEP &amp; ROAS (15 alat)</a></li>
+            <li><a href="/panduan/">Panduan UMKM (12 artikel)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Produk &amp; Info</h3>
+          <ul>
+            <li><a href="/toolkit-excel-umkm/">Toolkit Excel + PDF</a></li>
+            <li><a href="/tentang/">Metode &amp; disclaimer</a></li>
+            <li><a href="/sitemap.xml">Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Pembaruan data referensi: Desember 2026</span>
+        <span>Periksa tarif terbaru di menu Rincian Penghasilan Seller Centre atau dashboard merchant Anda.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>

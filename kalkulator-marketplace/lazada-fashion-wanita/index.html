@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kalkulator Biaya Admin Lazada Fashion Wanita | HitungDagang</title>
+  <meta name="description" content="Hitung potongan admin Lazada kategori Fashion Wanita (9.5%), program promo/dinamis (cap Rp20.000), dan biaya proses Rp1.250.">
+  <link rel="canonical" href="https://mrizzafr15.github.io/kalkulator-marketplace/lazada-fashion-wanita/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Kalkulator Biaya Admin Lazada Fashion Wanita | HitungDagang">
+  <meta property="og:description" content="Hitung potongan admin Lazada kategori Fashion Wanita (9.5%), program promo/dinamis (cap Rp20.000), dan biaya proses Rp1.250.">
+  <meta property="og:url" content="https://mrizzafr15.github.io/kalkulator-marketplace/lazada-fashion-wanita/">
+  <meta property="og:site_name" content="HitungDagang">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Kalkulator Biaya Admin Lazada Fashion Wanita","description":"Hitung potongan admin Lazada kategori Fashion Wanita (9.5%), program promo/dinamis (cap Rp20.000), dan biaya proses Rp1.250.","url":"https://mrizzafr15.github.io/kalkulator-marketplace/lazada-fashion-wanita/","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"IDR"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Beranda","item":"https://mrizzafr15.github.io/"},{"@type":"ListItem","position":2,"name":"Marketplace","item":"https://mrizzafr15.github.io/kalkulator-marketplace/"},{"@type":"ListItem","position":3,"name":"Lazada Fashion Wanita"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Berapa biaya komisi Lazada untuk fashion wanita?","acceptedAnswer":{"@type":"Answer","text":"Estimasi penjual Marketplace reguler berada di kisaran sekitar 8%-10% sedangkan LazMall dapat mencapai hingga ~11,7%, ditambah biaya proses Rp1.250 untuk toko berusia di atas 90 hari."}},{"@type":"Question","name":"Berapa batas maksimal potongan Free Shipping Max Lazada?","acceptedAnswer":{"@type":"Answer","text":"Untuk produk non-elektronik, biaya program Free Shipping Max dibatasi maksimal Rp20.000 per produk (termasuk PPN)."}},{"@type":"Question","name":"Apakah voucher toko sendiri dikenakan biaya tambahan di Lazada?","acceptedAnswer":{"@type":"Answer","text":"Umumnya kampanye voucher yang dibuat mandiri oleh toko tidak dikenakan biaya tambahan komisi."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">H</span>
+        <span>HitungDagang</span>
+      </a>
+      <nav class="site-nav" aria-label="Menu utama">
+        <a href="/kalkulator-marketplace/" class="is-active">Marketplace</a><a href="/kalkulator-hpp/" class="">HPP Usaha</a><a href="/kalkulator-ojol/" class="">Markup Ojol</a><a href="/kalkulator-bep-roas/" class="">BEP &amp; ROAS</a><a href="/panduan/" class="">Panduan</a>
+        <a class="nav-cta" href="/toolkit-excel-umkm/">Toolkit Excel</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      
+      <nav class="breadcrumb" aria-label="Navigasi lokasi"><a href="/">Beranda</a><span aria-hidden="true">/</span> <a href="/kalkulator-marketplace/">Marketplace</a><span aria-hidden="true">/</span> <span aria-current="page">Lazada Fashion Wanita</span></nav>
+      <div class="page-head">
+        <h1>Kalkulator Biaya Admin Lazada Fashion Wanita</h1>
+        <p class="page-lead">Hitung estimasi potongan komisi penjual Lazada Indonesia kategori fashion wanita (gamis, blus, hijab, rok). Tersedia toggle seller Reguler vs LazMall, biaya proses Rp1.250 (&gt;90 hari), dan Free Shipping Max dengan batas maksimal Rp20.000 per item.</p>
+      </div>
+
+      <section id="calc-marketplace" class="calc-grid"
+        data-platform="Lazada"
+        data-regular-admin="9.5"
+        data-mall-admin="11.7"
+        data-default-dynamic="4"
+        data-dynamic-cap="20000"
+        data-processing-fee="1250">
+
+        <div class="panel">
+          <h2 class="panel-title">Input biaya &amp; harga jual</h2>
+
+          <div class="segmented" role="group" aria-label="Mode hitung">
+            <button type="button" id="mode-profit" class="is-active">Cek laba bersih</button>
+            <button type="button" id="mode-price">Cari harga jual ideal</button>
+          </div>
+
+          <div class="segmented" role="group" aria-label="Status toko">
+            <button type="button" id="seller-regular" class="is-active">Reguler / Star (9.5%)</button>
+            <button type="button" id="seller-mall">Mall / Official (11.7%)</button>
+          </div>
+
+          <div class="field-grid">
+            <div class="field">
+              <label for="inp-hpp">HPP / Modal barang</label>
+              <div class="input-wrap">
+                <span class="input-prefix">Rp</span>
+                <input id="inp-hpp" type="number" min="0" step="500" value="58000">
+              </div>
+            </div>
+            <div class="field">
+              <label for="inp-packing">Packing &amp; iklan / order</label>
+              <div class="input-wrap">
+                <span class="input-prefix">Rp</span>
+                <input id="inp-packing" type="number" min="0" step="500" value="5000">
+              </div>
+            </div>
+
+            <div class="field" id="wrap-sell-price">
+              <label for="inp-price">Harga jual di etalase</label>
+              <div class="input-wrap">
+                <span class="input-prefix">Rp</span>
+                <input id="inp-price" type="number" min="0" step="500" value="129000">
+              </div>
+            </div>
+            <div class="field is-hidden" id="wrap-target-margin">
+              <label for="inp-target-margin">Target margin bersih</label>
+              <div class="input-wrap">
+                <input id="inp-target-margin" type="number" min="1" max="75" step="1" value="25">
+                <span class="input-suffix">%</span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="inp-discount">Diskon / voucher toko</label>
+              <div class="input-wrap">
+                <span class="input-prefix">Rp</span>
+                <input id="inp-discount" type="number" min="0" step="500" value="10000">
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="inp-admin">Tarif admin / komisi</label>
+              <div class="input-wrap">
+                <input id="inp-admin" type="number" min="0" max="40" step="0.25" value="9.5">
+                <span class="input-suffix">%</span>
+              </div>
+            </div>
+            <div class="field">
+              <label for="inp-dynamic">Free Shipping Max</label>
+              <div class="input-wrap">
+                <input id="inp-dynamic" type="number" min="0" max="30" step="0.25" value="4">
+                <span class="input-suffix">%</span>
+              </div>
+              <span class="field-hint">Dibatasi otomatis maksimal Rp20.000 per item.</span>
+            </div>
+
+            <div class="field">
+              <label for="inp-proc">Biaya proses pesanan</label>
+              <div class="input-wrap">
+                <span class="input-prefix">Rp</span>
+                <input id="inp-proc" type="number" min="0" step="50" value="1250">
+              </div>
+            </div>
+
+            <div class="field field-full">
+              <label class="check-row">
+                <input id="chk-xtra" type="checkbox" checked>
+                <span>Aktifkan potongan Free Shipping Max</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel" aria-live="polite">
+          <h2 class="panel-title">Hasil perhitungan</h2>
+          <div class="result-hero">
+            <div id="res-hero-label" class="result-label">Laba bersih per pesanan</div>
+            <div id="res-hero-value" class="result-value tabular">Rp0</div>
+            <div id="res-status-pill" class="status-pill status-safe">Menghitung...</div>
+          </div>
+
+          <div class="split-bar" aria-hidden="true">
+            <div id="seg-cost" class="split-seg-cost" style="width: 50%"></div>
+            <div id="seg-fee" class="split-seg-fee" style="width: 20%"></div>
+            <div id="seg-profit" class="split-seg-profit" style="width: 30%"></div>
+          </div>
+          <div class="split-legend">
+            <span><i class="dot" style="background:#4D635B"></i>Modal</span>
+            <span><i class="dot" style="background:#B45309"></i>Potongan</span>
+            <span><i class="dot" style="background:#0B6E4F"></i>Laba bersih</span>
+          </div>
+
+          <table class="ledger">
+            <tbody>
+              <tr><td>Harga setelah diskon</td><td class="num" id="res-net-price">Rp0</td></tr>
+              <tr><td>Potongan admin / komisi</td><td class="num" id="res-admin-fee">Rp0</td></tr>
+              <tr><td>Free Shipping Max</td><td class="num" id="res-dyn-fee">Rp0</td></tr>
+              <tr><td>Biaya proses pesanan</td><td class="num" id="res-proc-fee">Rp0</td></tr>
+              <tr><td><strong>Total potongan platform</strong></td><td class="num"><strong id="res-total-fee">Rp0</strong></td></tr>
+              <tr><td>Dana cair ke saldo</td><td class="num" id="res-payout">Rp0</td></tr>
+              <tr><td>Total modal (HPP + packing)</td><td class="num" id="res-cost">Rp0</td></tr>
+              <tr class="ledger-total"><td>Laba bersih / order</td><td class="num" id="res-profit">Rp0</td></tr>
+              <tr><td>Harga minimal aman (target margin)</td><td class="num"><strong id="res-min-price">Rp0</strong></td></tr>
+            </tbody>
+          </table>
+
+          <div class="result-actions">
+            <button type="button" id="btn-copy-summary" class="btn btn-secondary btn-sm">Salin ringkasan</button>
+            <span id="copy-feedback" class="copy-feedback"></span>
+          </div>
+        </div>
+      </section>
+
+      
+    <section class="toolkit-cta" aria-label="Rekomendasi Toolkit UMKM">
+      <div>
+        <h2>Jualan Fashion Wanita lebih dari 1 produk?</h2>
+        <p>Hitung sampai 25 SKU sekaligus, catat arus kas harian, dan pantau stok bahan otomatis di satu workbook Excel + panduan PDF praktis.</p>
+      </div>
+      <div class="toolkit-cta-box">
+        <div class="price-row">
+          <span class="price-now tabular">Rp49.000</span>
+          <span class="price-old tabular">Rp99.000</span>
+        </div>
+        <a class="btn btn-primary" href="https://lynk.id/mrizzafr/5pve2nde2dov" target="_blank" rel="noopener">Ambil Toolkit Excel + PDF</a>
+        <a class="sub-link" href="/toolkit-excel-umkm/">Lihat isi 6 sheet &amp; panduan</a>
+      </div>
+    </section>
+  
+
+      <div class="content-split">
+        <section class="panel">
+          <h2 class="panel-title">Tips menjaga margin Fashion Wanita</h2>
+          <ul class="tips-list">
+            <li>Seller Lazada baru (&lt;90 hari) umumnya masih mendapat penyesuaian biaya proses; ubah kolom biaya proses ke 0 bila akun Anda masih bebas biaya.</li><li>Untuk produk non-elektronik bernilai tinggi, batas Free Shipping Max Rp20.000 membantu menahan lonjakan potongan.</li><li>Tambahkan buffer retur ukuran Rp2.000-Rp4.000 ke kolom packing &amp; iklan.</li>
+          </ul>
+        </section>
+        <section class="panel">
+          <h2 class="panel-title">Pertanyaan umum</h2>
+          
+    <div class="faq-list">
+      
+        <details open>
+          <summary>Berapa biaya komisi Lazada untuk fashion wanita?</summary>
+          <p>Estimasi penjual Marketplace reguler berada di kisaran sekitar 8%-10% sedangkan LazMall dapat mencapai hingga ~11,7%, ditambah biaya proses Rp1.250 untuk toko berusia di atas 90 hari.</p>
+        </details>
+        <details>
+          <summary>Berapa batas maksimal potongan Free Shipping Max Lazada?</summary>
+          <p>Untuk produk non-elektronik, biaya program Free Shipping Max dibatasi maksimal Rp20.000 per produk (termasuk PPN).</p>
+        </details>
+        <details>
+          <summary>Apakah voucher toko sendiri dikenakan biaya tambahan di Lazada?</summary>
+          <p>Umumnya kampanye voucher yang dibuat mandiri oleh toko tidak dikenakan biaya tambahan komisi.</p>
+        </details>
+    </div>
+  
+        </section>
+      </div>
+
+      
+      
+    <section class="section-block">
+      <div class="section-head">
+        <h2>Kalkulator terkait</h2>
+      </div>
+      <div class="link-grid">
+        
+          <a class="link-item" href="/kalkulator-marketplace/lazada-fashion-pria/">
+            <strong>Lazada Fashion Pria</strong>
+            <span>Admin 9.5%</span>
+          </a>
+          <a class="link-item" href="/kalkulator-marketplace/lazada-skincare-kecantikan/">
+            <strong>Lazada Skincare &amp; Kecantikan</strong>
+            <span>Admin 9%</span>
+          </a>
+          <a class="link-item" href="/kalkulator-marketplace/lazada-makanan-minuman/">
+            <strong>Lazada Makanan &amp; Minuman</strong>
+            <span>Admin 8%</span>
+          </a>
+          <a class="link-item" href="/kalkulator-marketplace/lazada-perlengkapan-rumah/">
+            <strong>Lazada Perlengkapan Rumah</strong>
+            <span>Admin 8.5%</span>
+          </a>
+          <a class="link-item" href="/kalkulator-bep-roas/roas-shopee-ads/">
+            <strong>ROAS Minimal Iklan</strong>
+            <span>Cek batas CPA Max</span>
+          </a>
+          <a class="link-item" href="/panduan/perbandingan-biaya-admin-shopee-tokopedia-tiktok-lazada-blibli/">
+            <strong>Perbandingan 5 Marketplace</strong>
+            <span>Tabel tarif terbaru</span>
+          </a>
+      </div>
+    </section>
+  
+
+      <p class="disclaimer">Catatan: Tarif estimasi Lazada (Marketplace / LazMall) mengacu pada gambaran umum 2025/2026 dan dapat berbeda di tiap sub-kategori atau promo. Selalu sesuaikan kolom tarif dengan rincian penghasilan di Seller Centre Anda.</p>
+    
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>HitungDagang</h3>
+          <p>Kalkulator gratis HPP, potongan marketplace, dan harga jual ojol untuk UMKM Indonesia.</p>
+        </div>
+        <div>
+          <h3>Kalkulator Marketplace</h3>
+          <ul>
+            <li><a href="/kalkulator-marketplace/">Semua 40 kategori</a></li>
+            <li><a href="/kalkulator-marketplace/shopee-fashion-wanita/">Shopee Fashion</a></li>
+            <li><a href="/kalkulator-marketplace/tiktok-tokopedia-fashion/">TikTok Shop / Tokopedia</a></li>
+            <li><a href="/kalkulator-marketplace/lazada-fashion-wanita/">Lazada Fashion</a></li>
+            <li><a href="/kalkulator-marketplace/blibli-fashion-muslim/">Blibli Fashion</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>HPP, Ojol &amp; BEP</h3>
+          <ul>
+            <li><a href="/kalkulator-hpp/">Semua 50 HPP usaha</a></li>
+            <li><a href="/kalkulator-ojol/">Markup GoFood / Grab / ShopeeFood</a></li>
+            <li><a href="/kalkulator-bep-roas/">BEP &amp; ROAS (15 alat)</a></li>
+            <li><a href="/panduan/">Panduan UMKM (12 artikel)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Produk &amp; Info</h3>
+          <ul>
+            <li><a href="/toolkit-excel-umkm/">Toolkit Excel + PDF</a></li>
+            <li><a href="/tentang/">Metode &amp; disclaimer</a></li>
+            <li><a href="/sitemap.xml">Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Pembaruan data referensi: Desember 2026</span>
+        <span>Periksa tarif terbaru di menu Rincian Penghasilan Seller Centre atau dashboard merchant Anda.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>

@@ -889,6 +889,97 @@ main {
   display: none !important;
 }
 
+/* Filter Category Pills */
+.filter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.filter-pill {
+  padding: 6px 13px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-surface);
+  color: var(--ink-muted);
+  font-family: inherit;
+  font-size: 0.84rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.filter-pill:hover {
+  border-color: var(--accent-primary);
+  color: var(--accent-primary);
+}
+
+.filter-pill.is-active {
+  background: var(--accent-primary);
+  border-color: var(--accent-primary);
+  color: #FFFFFF;
+}
+
+/* Guide / Pillar Article Typography */
+.guide-meta {
+  font-size: 0.86rem;
+  color: var(--ink-muted);
+  margin-top: 8px;
+}
+
+.guide-article {
+  max-width: 78ch;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-line);
+  border-radius: var(--radius-md);
+  padding: 28px;
+  margin-bottom: 24px;
+}
+
+.guide-article h2 {
+  margin: 24px 0 10px;
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--ink-primary);
+  border-bottom: 1px solid var(--border-line);
+  padding-bottom: 6px;
+}
+
+.guide-article h2:first-child {
+  margin-top: 0;
+}
+
+.guide-article p {
+  margin: 0 0 12px;
+  color: var(--ink-primary);
+  font-size: 0.98rem;
+  line-height: 1.7;
+}
+
+.guide-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 14px 0 18px;
+  font-size: 0.92rem;
+}
+
+.guide-table th,
+.guide-table td {
+  padding: 10px 12px;
+  border: 1px solid var(--border-line);
+  text-align: left;
+}
+
+.guide-table th {
+  background: var(--bg-soft);
+  font-weight: 800;
+  color: var(--ink-primary);
+}
+
+.guide-table tr:nth-child(even) td {
+  background: #FAFBFB;
+}
+
 /* Responsive */
 @media (max-width: 900px) {
   .calc-grid,
